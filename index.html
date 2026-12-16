@@ -112,233 +112,27 @@ body .division-section .section-head .kicker {
     font-size: 19px;
     padding: 12px 5px;
   }
-.division-orbit {
-  position: relative;
-  width: 100%;
-  max-width: 650px;
-  height: 540px;
-  margin: 30px auto;
-}
 
-.orbit-center {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 190px;
-  text-align: center;
-  color: #d6b66f;
-  z-index: 2;
-  font-family: Georgia, serif;
-}
-
-.orbit-center span,
-.orbit-center strong {
-  display: block;
-  font-size: 27px;
-  font-weight: normal;
-}
-
-.orbit-center strong {
-  font-size: 30px;
-  font-style: italic;
-}
-
-.orbit-center i {
-  display: block;
-  font-size: 9px;
-  margin-top: 10px;
-  letter-spacing: 2px;
-  font-style: normal;
-  color: #ffffff99;
-}
-
-.division-circle {
-  position: absolute;
-  width: 112px;
-  height: 112px;
-  border: 2px solid #c6a45a;
+.division-logo {
+  width: 76px;
+  height: 76px;
+  border: 1px solid #c6a45a;
   border-radius: 50%;
-  background: #17452f;
-  color: white;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  text-decoration: none;
-  z-index: 3;
-  box-shadow: 0 0 18px #0003;
-  transition: .3s;
-}
-
-.division-circle:hover {
-  transform: scale(1.08);
-  background: #205b3c;
-}
-
-.division-circle img {
-  width: 48px;
-  height: 48px;
-  object-fit: contain;
-}
-
-.division-circle span {
-  font-size: 11px;
-  font-weight: 600;
-}
-
-.d1 {
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.d2 {
-  top: 115px;
-  right: 5%;
-}
-
-.d3 {
-  bottom: 35px;
-  right: 18%;
-}
-
-.d4 {
-  bottom: 35px;
-  left: 18%;
-}
-
-.d5 {
-  top: 115px;
-  left: 5%;
-}
-
-@media (max-width: 600px) {
-  .division-orbit {
-    height: 440px;
-  }
-
-  .division-circle {
-    width: 88px;
-    height: 88px;
-  }
-
-  .division-circle img {
-    width: 36px;
-    height: 36px;
-  }
-
-  .division-circle span {
-    font-size: 9px;
-  }
-
-  .d2 { right: 0; }
-  .d5 { left: 0; }
-  .d3 { right: 10%; bottom: 25px; }
-  .d4 { left: 10%; bottom: 25px; }
-
-  .orbit-center {
-    width: 150px;
-  }
-
-  .orbit-center span { font-size: 22px; }
-  .orbit-center strong { font-size: 25px; }
-  }
-.division-orbit::before {
-  content: "";
-  position: absolute;
-  width: 72%;
-  height: 72%;
-  left: 14%;
-  top: 14%;
-  border: 2px solid #c6a45a;
-  border-radius: 50%;
-  z-index: 1;
-  opacity: .8;
-}
-  /* PERBAIKAN DIAGRAM DIVISI */
-.division-orbit {
-  position: relative;
-  width: 100%;
-  max-width: 650px;
-  height: 540px;
-  margin: 30px auto;
-}
-
-/* Lingkaran emas penghubung */
-.division-orbit::before {
-  content: "";
-  position: absolute;
-  width: 72%;
-  height: 72%;
-  left: 14%;
-  top: 14%;
-  border: 2px solid #c6a45a;
-  border-radius: 50%;
-  z-index: 1;
-  pointer-events: none;
-}
-
-.division-circle {
-  position: absolute;
-  width: 112px;
-  height: 112px;
-  box-sizing: border-box;
-  border: 2px solid #c6a45a;
-  border-radius: 50%;
-  background: #17452f;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  text-decoration: none;
-  z-index: 3;
-}
-
-.division-circle img {
-  width: 48px;
-  height: 48px;
-  object-fit: contain;
+  background: #ffffff08;
+  margin-bottom: 19px;
   flex-shrink: 0;
 }
 
-.division-circle span {
-  font-size: 11px;
-  font-weight: 600;
+.division-logo img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
 }
-
-.orbit-center {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 190px;
-  text-align: center;
-  color: #d6b66f;
-  z-index: 2;
-  font-family: Georgia, serif;
-}
-
-.d1 { top: 0; left: 50%; transform: translateX(-50%); }
-.d2 { top: 115px; right: 5%; }
-.d3 { bottom: 35px; right: 18%; }
-.d4 { bottom: 35px; left: 18%; }
-.d5 { top: 115px; left: 5%; }
-
-@media(max-width:600px) {
-  .division-orbit { height: 440px; }
-  .division-circle { width: 88px; height: 88px; }
-  .division-circle img { width: 36px; height: 36px; }
-  .division-circle span { font-size: 9px; }
-  .d2 { right: 0; }
-  .d5 { left: 0; }
-  .d3 { right: 10%; bottom: 25px; }
-  .d4 { left: 10%; bottom: 25px; }
-  .orbit-center { width: 150px; }
-}
+  
 </style>
 </head>
 <body>
