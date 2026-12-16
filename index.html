@@ -96,9 +96,29 @@ body .division-section .section-head .kicker {
     height: 140px;
   }
 }
+.bismillah {
+  background: #103627;
+  color: #d6b66f;
+  text-align: center;
+  padding: 15px 10px;
+  font-family: serif;
+  font-size: 25px;
+  border-bottom: 1px solid #d6b66f55;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+  .bismillah {
+    font-size: 19px;
+    padding: 12px 5px;
+  }
+}
 </style>
 </head>
 <body>
+  <div class="bismillah">
+  <span>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
+</div>
 <header><div class="wrap nav">
 <a class="brand" href="#beranda" aria-label="OSMA beranda"><span class="brand-mark">O</span><span class="brand-name">OSMA</span></a>
 <button class="menu-btn" aria-label="Buka menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
