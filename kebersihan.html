@@ -16,7 +16,22 @@ body{margin:0;background:#f5f6f2;color:var(--ink);font-family:Arial,Helvetica,sa
 .hero{background:linear-gradient(135deg,#103627,#1b5039);color:#fff;text-align:center;padding:54px 20px 58px;position:relative;overflow:hidden}
 .hero:before,.hero:after{content:"";position:absolute;border:1px solid #d6b66f33;border-radius:50%;width:260px;height:260px;top:-150px}
 .hero:before{left:-100px}.hero:after{right:-100px}
-.symbol{width:76px;height:76px;margin:0 auto 14px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:28px;background:#ffffff0b}
+.symbol{
+  width:140px;
+  height:140px;
+  margin:0 auto 24px;
+  border:2px solid var(--gold);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#ffffff0b;
+}
+
+.symbol img{
+  width:100px;
+  height:100px;
+  object-fit:contain;
+}
 .eyebrow{color:#e2c77f;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:bold}
 h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(30px,6vw,46px);margin:8px 0}
 .hero p{max-width:650px;margin:0 auto;color:#e5eee8}
@@ -44,7 +59,9 @@ h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(30px,6vw,46px);marg
 <body>
 <header class="top"><div class="top-inner"><div class="brand">OSMA · MA'HAD AL-WAFA</div><a class="back" href="index.html">← Kembali ke Beranda</a></div></header>
 <section class="hero">
-  <div class="symbol">✿</div>
+  <div class="symbol">
+  <img src="Logo-kebersihan.png" alt="Logo Divisi Kebersihan">
+  </div>
   <div class="eyebrow">Organisasi Santri Ma'had Al-Wafa</div>
   <h1>Divisi Kebersihan</h1>
   <p>Menciptakan lingkungan pesantren yang bersih, sehat, nyaman, dan tertata.</p>
