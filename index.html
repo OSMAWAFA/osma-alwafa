@@ -132,7 +132,94 @@ body .division-section .section-head .kicker {
   object-fit: contain;
   display: block;
 }
-  
+ 
+.division-section {
+  background: var(--green);
+  border-top: 1px solid var(--gold);
+}
+
+.division-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.division {
+  position: relative;
+  min-height: 260px;
+  padding: 28px 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(145deg, #1b5039, #103627);
+  border: 1px solid #c6a45a;
+  border-radius: 16px;
+  transition: .3s ease;
+}
+
+.division:hover {
+  transform: translateY(-7px);
+  background: #245a40;
+  box-shadow: 0 12px 25px #0003;
+}
+
+.division-number {
+  color: #d6b66f;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-bottom: 22px;
+  opacity: .9;
+}
+
+.division h3 {
+  color: #e4c77f;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.division p {
+  color: #e0e9e2;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+
+.division-link {
+  color: #d6b66f;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+@media (max-width: 1000px) {
+  .division-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .division-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .division {
+    min-height: 230px;
+    padding: 20px 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .division-grid {
+    grid-template-columns: 1fr;
+  }
+}
+ 
 </style>
 </head>
 <body>
@@ -148,39 +235,57 @@ body .division-section .section-head .kicker {
 <section class="hero" id="beranda"><div class="wrap hero-grid"><div><div class="eyebrow">Organisasi Santri Ma'had Al-Wafa</div><h1>Bersama Membangun <span>Generasi</span></h1><p>Wadah pengembangan diri, kepemimpinan, dan kebersamaan santri Ma'had Al-Wafa untuk tumbuh menjadi pribadi yang berilmu, berakhlak, dan bertanggung jawab.</p><div class="actions"><a class="btn btn-gold" href="#tentang">Kenali OSMA</a><a class="btn btn-outline" href="#divisi">Jelajahi Divisi</a></div></div><div class="hero-card"><div><div class="seal">OSMA</div><strong>Ma'had Al-Wafa</strong><span class="motto">BERILMU • BERAKHLAK • BERORGANISASI</span></div></div></div></section>
 <section id="tentang"><div class="wrap"><div class="section-head"><div class="kicker">Mengenal lebih dekat</div><h2>Tentang OSMA</h2><p>Kenali peran, tujuan, dan semangat Organisasi Santri Ma'had Al-Wafa.</p></div><div class="about-grid"><article class="panel"><h3>Profil OSMA</h3><p>OSMA (Organisasi Santri Ma'had Al-Wafa) merupakan wadah bagi para santri untuk belajar berorganisasi, melatih kepemimpinan, mengembangkan potensi, serta ikut berperan dalam menciptakan lingkungan pesantren yang tertib dan produktif.</p></article><article class="panel"><h3>Visi dan Misi</h3><p><b>Visi</b><br>Menjadi organisasi santri yang aktif, berintegritas, dan menjadi wadah pengembangan potensi serta kepemimpinan santri.</p><div class="values"><div class="value"><span class="dot">1</span><span><b>Misi 1</b><br><small>Membangun kedisiplinan dan tanggung jawab santri.</small></span></div><div class="value"><span class="dot">2</span><span><b>Misi 2</b><br><small>Mengembangkan potensi dan kreativitas santri.</small></span></div><div class="value"><span class="dot">3</span><span><b>Misi 3</b><br><small>Menumbuhkan kebersamaan dan kepedulian.</small></span></div></div></article></div></div></section>
 <section class="dark-section" id="struktur"><div class="wrap"><div class="section-head"><div class="kicker">Kerja sama dan amanah</div><h2>Struktur Kepengurusan</h2><p>Kepengurusan OSMA Periode 2026-2027.</p></div><div class="structure-card"><div class="structure-flow"><div class="org-node"><strong>Pembina</strong><span>Ust. Muttaqin, Lc., M.E., CWC. حفظه الله</span></div><div class="connector"></div><div class="org-node"><strong>Ketua Umum</strong><span>Nur Raihan Setiawan حفظه الله</span></div><div class="connector"></div><div class="org-node"><strong>Sekretaris</strong><span>Muhammad Azzam Saputra حفظه الله</span></div></div></div></div></section>
-<section class="division-section" id="divisi"><div class="wrap"><div class="section-head"><div class="kicker">Divisi OSMA</div><h2>Divisi OSMA</h2><p>Lima divisi yang mendukung kegiatan dan kehidupan santri.</p></div><div class="division-orbit">
-  <div class="orbit-center">
-    <span>The Five</span>
-    <strong>Division</strong>
-    <i>OSMA · MA'HAD AL-WAFA</i>
+
+<section class="division-section" id="divisi">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="kicker">Divisi OSMA</div>
+      <h2>Divisi OSMA</h2>
+      <p>Lima divisi yang mendukung kegiatan dan kehidupan santri.</p>
+    </div>
+
+    <div class="division-grid">
+
+      <a href="ibadah.html" class="division">
+        <span class="division-number">01</span>
+        <h3>Ibadah</h3>
+        <p>Membangun kedisiplinan dan kesadaran beribadah.</p>
+        <span class="division-link">Lihat Divisi ↗</span>
+      </a>
+
+      <a href="bahasa.html" class="division">
+        <span class="division-number">02</span>
+        <h3>Bahasa</h3>
+        <p>Mengembangkan kemampuan bahasa Arab dan Inggris.</p>
+        <span class="division-link">Lihat Divisi ↗</span>
+      </a>
+
+      <a href="kebersihan.html" class="division">
+        <span class="division-number">03</span>
+        <h3>Kebersihan</h3>
+        <p>Menciptakan lingkungan pesantren yang bersih dan nyaman.</p>
+        <span class="division-link">Lihat Divisi ↗</span>
+      </a>
+
+      <a href="kegiatan.html" class="division">
+        <span class="division-number">04</span>
+        <h3>Kegiatan</h3>
+        <p>Mengembangkan kreativitas dan potensi para santri.</p>
+        <span class="division-link">Lihat Divisi ↗</span>
+      </a>
+
+      <a href="keamanan.html" class="division">
+        <span class="division-number">05</span>
+        <h3>Keamanan</h3>
+        <p>Menjaga ketertiban dan kedisiplinan lingkungan pesantren.</p>
+        <span class="division-link">Lihat Divisi ↗</span>
+      </a>
+
+    </div>
   </div>
+</section>
 
-  <a class="division-circle d1" href="ibadah.html">
-    <img src="Logo-ibadah.png" alt="Logo Ibadah">
-    <span>Ibadah</span>
-  </a>
-
-  <a class="division-circle d2" href="bahasa.html">
-    <img src="Logo-bahasa.png" alt="Logo Bahasa">
-    <span>Bahasa</span>
-  </a>
-
-  <a class="division-circle d3" href="kebersihan.html">
-    <img src="Logo-kebersihan.png" alt="Logo Kebersihan">
-    <span>Kebersihan</span>
-  </a>
-
-  <a class="division-circle d4" href="kegiatan.html">
-    <img src="Logo-kegiatan.png" alt="Logo Kegiatan">
-    <span>Kegiatan</span>
-  </a>
-
-  <a class="division-circle d5" href="keamanan.html">
-    <img src="Logo-keamanan.png" alt="Logo Keamanan">
-    <span>Keamanan</span>
-  </a>
-</div>
-</div></section>
 <section class="gallery" id="galeri">
   <div class="wrap">
     <div class="section-head">
