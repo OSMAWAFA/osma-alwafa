@@ -443,6 +443,20 @@ body .division-section .section-head .kicker {
   background-position: center;
   background-repeat: no-repeat;
 }
+  .footer-calligraphy {
+  min-height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.footer-calligraphy img {
+  width: 280px;
+  max-width: 80%;
+  height: auto;
+  object-fit: contain;
+}
 </style>
   <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 </head>
@@ -591,8 +605,17 @@ body .division-section .section-head .kicker {
   <section class="cta"><h2>Satu Amanah, Banyak Kebaikan</h2><p>Berorganisasi adalah kesempatan untuk belajar melayani, bekerja sama, dan memberi manfaat bagi lingkungan.</p><a class="btn btn-gold" href="#tentang">Kenali OSMA</a></section>
 
 </main>
-<footer><div class="wrap footer-row"><span>© <span id="year"></span> <b>OSMA•Organisasi Santri Ma'had Al-Wafa</b>. All Right Reserved.</span><span>Email: <span class="gold">osmawafa2003@gmail.com</span> · Media sosial: <span class="gold">@pesantrenalwafa</span></span></div></footer>
-<script>
+<footer>
+  <div class="footer-calligraphy">
+    <img src="بسم الله الرحمن الرحيم_20261219_004708_0000.png.png" alt="Kaligrafi OSMA">
+  </div>
+
+  <div class="wrap footer-row">
+    <span>© <span id="year"></span> <b>OSMA•Organisasi Santri Ma'had Al-Wafa</b>. All Right Reserved.</span>
+    <span>Email: <span class="gold">osmawafa2003@gmail.com</span> · Media sosial: <span class="gold">@pesantrenalwafa</span></span>
+  </div>
+</footer>
+  <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
 </script>
