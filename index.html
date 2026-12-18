@@ -366,6 +366,46 @@ body .division-section .section-head .kicker {
 #tentang .panel b {
   color: #123d2d;
 }
+  
+/* DIVISI OSMA - LOGO STYLE */
+.division-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.division {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.division-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.division-number {
+  display: none;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .division-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* HP */
+@media (max-width: 600px) {
+  .division-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 </style>
   <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 </head>
@@ -415,6 +455,7 @@ body .division-section .section-head .kicker {
 <section id="tentang"><div class="wrap"><div class="section-head"><div class="kicker">Mengenal lebih dekat</div><h2>Tentang OSMA</h2><p>Kenali peran, tujuan, dan semangat Organisasi Santri Ma'had Al-Wafa.</p></div><div class="about-grid"><article class="panel"><h3>Profil OSMA</h3><p>OSMA (Organisasi Santri Ma'had Al-Wafa) merupakan wadah bagi para santri untuk belajar berorganisasi, melatih kepemimpinan, mengembangkan potensi, serta ikut berperan dalam menciptakan lingkungan pesantren yang tertib dan produktif.</p></article><article class="panel"><h3>Visi dan Misi</h3><p><b>Visi</b><br>Menjadi organisasi santri yang aktif, berintegritas, dan menjadi wadah pengembangan potensi serta kepemimpinan santri.</p><div class="values"><div class="value"><span class="dot">1</span><span><b>Misi 1</b><br><small>Membangun kedisiplinan dan tanggung jawab santri.</small></span></div><div class="value"><span class="dot">2</span><span><b>Misi 2</b><br><small>Mengembangkan potensi dan kreativitas santri.</small></span></div><div class="value"><span class="dot">3</span><span><b>Misi 3</b><br><small>Menumbuhkan kebersamaan dan kepedulian.</small></span></div></div></article></div></div></section>
 <section class="dark-section" id="struktur"><div class="wrap"><div class="section-head"><div class="kicker">Kerja sama dan amanah</div><h2>Struktur Kepengurusan</h2><p>Kepengurusan OSMA Periode 2026-2027.</p></div><div class="structure-card"><div class="structure-flow"><div class="org-node"><strong>Pembina</strong><span>Ust. Muttaqin, Lc., M.E., CWC. حفظه الله</span></div><div class="connector"></div><div class="org-node"><strong>Ketua Umum</strong><span>Nur Raihan Setiawan حفظه الله</span></div><div class="connector"></div><div class="org-node"><strong>Sekretaris</strong><span>Muhammad Azzam Saputra حفظه الله</span></div></div></div></div></section>
 
+
 <section class="division-section" id="divisi">
   <div class="wrap">
 
@@ -427,31 +468,31 @@ body .division-section .section-head .kicker {
     <div class="division-grid">
 
       <a href="ibadah.html" class="division">
-        <span class="division-number">01</span>
+        <img src="a_clean_vector_emblem_logo_on_a_white_background.png" alt="Logo OSMA" class="division-logo">
         <h3>Ibadah</h3>
         <span class="division-link">Lihat Divisi ↗</span>
       </a>
 
       <a href="bahasa.html" class="division">
-        <span class="division-number">02</span>
+        <img src="a_clean_vector_emblem_logo_on_a_white_background.png" alt="Logo OSMA" class="division-logo">
         <h3>Bahasa</h3>
         <span class="division-link">Lihat Divisi ↗</span>
       </a>
 
       <a href="kebersihan.html" class="division">
-        <span class="division-number">03</span>
+        <img src="a_clean_vector_emblem_logo_on_a_white_background.png" alt="Logo OSMA" class="division-logo">
         <h3>Kebersihan</h3>
         <span class="division-link">Lihat Divisi ↗</span>
       </a>
 
       <a href="kegiatan.html" class="division">
-        <span class="division-number">04</span>
+        <img src="a_clean_vector_emblem_logo_on_a_white_background.png" alt="Logo OSMA" class="division-logo">
         <h3>Kegiatan</h3>
         <span class="division-link">Lihat Divisi ↗</span>
       </a>
 
       <a href="keamanan.html" class="division">
-        <span class="division-number">05</span>
+        <img src="a_clean_vector_emblem_logo_on_a_white_background.png" alt="Logo OSMA" class="division-logo">
         <h3>Keamanan</h3>
         <span class="division-link">Lihat Divisi ↗</span>
       </a>
@@ -459,6 +500,7 @@ body .division-section .section-head .kicker {
     </div>
   </div>
 </section>
+
 
 <section class="gallery" id="galeri">
   <div class="wrap">
