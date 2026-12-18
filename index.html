@@ -333,6 +333,12 @@ body .division-section .section-head .kicker {
 #galeri .kicker {
   color: #ffffff;
 }
+  .brand-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  flex-shrink: 0;
+  }
 </style>
   <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 </head>
@@ -341,7 +347,10 @@ body .division-section .section-head .kicker {
   <img src="basmalah.png" alt="Bismillahirrahmanirrahim">
   </div>
 <header><div class="wrap nav">
-<a class="brand" href="#beranda" aria-label="OSMA beranda"><span class="brand-mark">O</span><span class="brand-name">OSMA</span></a>
+<a class="brand" href="#beranda" aria-label="OSMA beranda">
+  <img src="file_00000000c4e482118b06c4c759469a76.png" alt="Logo OSMA" class="brand-logo">
+  <span class="brand-name">OSMA</span>
+</a>
 <button class="menu-btn" aria-label="Buka menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
 <nav class="links" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#struktur">Kepengurusan</a><a href="#divisi">Divisi</a><a href="#galeri">Galeri</a></nav>
 </div></header>
