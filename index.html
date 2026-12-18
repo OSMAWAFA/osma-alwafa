@@ -281,6 +281,37 @@ body .division-section .section-head .kicker {
 }
 
 }
+/* Layout HERO DESKTOP */
+@media (min-width: 761px) {
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    grid-template-rows: auto 1fr;
+    align-items: center;
+    gap: 30px 50px;
+  }
+
+  .hero-calligraphy {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto;
+    transform: none;
+  }
+
+  .hero-copy {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .hero-card {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+  }
+}
   
 </style>
   <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
@@ -297,7 +328,13 @@ body .division-section .section-head .kicker {
 <main>
 
 <section class="hero" id="beranda">
+
+<section class="hero" id="beranda">
   <div class="wrap hero-grid">
+
+    <img class="hero-calligraphy"
+         src="arabic-calligraphy-1200x600-1797568336599.png"
+         alt="Ahlan wa Sahlan wa Marhaban">
 
     <div class="hero-copy">
       <div class="eyebrow">Organisasi Santri Ma'had Al-Wafa</div>
@@ -308,10 +345,6 @@ body .division-section .section-head .kicker {
         <a class="btn btn-outline" href="#divisi">Jelajahi Divisi</a>
       </div>
     </div>
-
-    <img class="hero-calligraphy"
-         src="arabic-calligraphy-1200x600-1797568336599.png"
-         alt="Ahlan wa Sahlan wa Marhaban">
 
     <div class="hero-card">
       <div>
